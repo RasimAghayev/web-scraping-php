@@ -2,6 +2,15 @@ stages:
   - validate
 
 validate:
-  image: alpine:3.20
+  stage: validate
+  image: php:8.1-cli-alpine3.19
+  before_script:
+    - apk add --no-cache git unzip zip icu-dev
+    - docker-php-ext-install intl
+    - php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
+    - php composer-setup.php --install-dir=/usr/local/bin --filename=composer --quiet
+    - php -r "unlink('composer-setup.php');"
+    - composer install --no-interaction --prefer-dist --no-progress
   script:
-    - echo CI_VALIDATION_OK
+    - vendor/bin/phpstan analyse --no-progress
+    - vendor/bin/phpunit --no-coverage
