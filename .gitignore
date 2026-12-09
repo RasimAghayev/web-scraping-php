@@ -50,3 +50,8 @@ id_ed25519*
 # Logs & temp
 *.log
 /tmp/
+
+# Repo standards: secrets and IDE artifacts (CLAUDE.md)
+!.env.example
+.idea/
+
