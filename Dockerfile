@@ -46,7 +46,7 @@
 
 # syntax=docker/dockerfile:1
 
-ARG PHP_IMAGE=php:8.1-cli-alpine3.19
+ARG PHP_IMAGE=php:8.4-cli-alpine3.19
 # Tag-pinned, not digest-pinned, matching the same disclosed limitation as
 # rest-api-mvc-php/Dockerfile: this build environment has no live registry
 # access to resolve today's sha256. Pin explicitly before production use:
