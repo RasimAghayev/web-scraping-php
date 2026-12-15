@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "web-scraping-php"
+abstract: "A PHP web scraping application with Docker-first development and community standards"
+type: software
+authors:
+  - family-names: "Aghayev"
+    given-names: "Rasim"
+repository-code: "https://github.com/RasimAghayev/web-scraping-php"
+license: MIT
+version: "0.1.0"
+date-released: "2026-12-15"
+keywords: []
