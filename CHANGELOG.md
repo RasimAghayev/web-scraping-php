@@ -1,10 +1,90 @@
 # Changelog
 
-All notable changes to this project are documented in this file.
-The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
-[Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+All notable changes to this project will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+
 ### Added
-- Governance baseline: golden branch flow guard, Dependabot (weekly, into `preview`) with auto-merge, CodeQL / security
-  scanning, and community health files (2026-12-15).
+
+- 
+
+### Changed
+
+- 
+
+### Deprecated
+
+- 
+
+### Removed
+
+- 
+
+### Fixed
+
+- 
+
+### Security
+
+- 
+
+---
+
+## [1.0.0] - 2026-12-08
+
+### Added
+
+- 
+
+### Changed
+
+- 
+
+### Deprecated
+
+- 
+
+### Removed
+
+- 
+
+### Fixed
+
+- 
+
+### Security
+
+- 
+
+---
+
+## Template for Future Releases
+
+## [VERSION] - YYYY-MM-DD
+
+### Added
+
+- New features
+
+### Changed
+
+- Changes in existing functionality
+
+### Deprecated
+
+- Soon-to-be removed features
+
+### Removed
+
+- Removed features
+
+### Fixed
+
+- Bug fixes
+
+### Security
+
+- Vulnerability fixes
