@@ -25,7 +25,7 @@ Closes #
 
 **Command run locally:**
 ```bash
-make verify
+docker run --rm -v "$PWD":/app -w /app composer:2 sh -c 'composer install && vendor/bin/phpstan analyse && vendor/bin/phpunit'
 ```
 
 **Exit code:** 
@@ -39,7 +39,7 @@ make verify
 
 - [ ] New tests added for new functionality
 - [ ] Existing tests updated for changes
-- [ ] All tests pass locally (`make test`)
+- [ ] All tests pass locally
 
 ## Documentation
 
@@ -63,9 +63,9 @@ make verify
 - [ ] PR title is a Conventional Commit (e.g., `feat(auth): add JWT refresh`)
 - [ ] One logical change per commit
 - [ ] No AI attribution in commits, PR title, or description
-- [ ] `make verify` passes locally
+- [ ] The verify command above passes locally
 - [ ] No secrets or sensitive data in changes
-- [ ] Branch named `phase-<n>/<topic>` cut from `test`
+- [ ] Branch named `<type>/<issue>-<slug>` cut from `test`
 - [ ] Target branch is `test`
 
 ## Additional Notes

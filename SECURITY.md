@@ -64,7 +64,7 @@ This policy covers vulnerabilities in:
 - Enable GitHub secret scanning and push protection
 - Use BuildKit `--mount=type=secret` for Docker build secrets
 - Pin GitHub Actions by commit SHA, not tags
-- Run `make security-scan` before submitting PRs
+- Run `composer audit` before submitting PRs
 
 ## Security Contact
 
